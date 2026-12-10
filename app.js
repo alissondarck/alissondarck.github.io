@@ -34,6 +34,9 @@ const translations = {
     "projects.axel.title": "Sistema de Workflow Corporativo",
     "projects.axel.desc":
       "Sistema sob medida para orquestração e automação de fluxos de trabalho internos, garantindo rastreabilidade de etapas, aprovações estruturadas, redução de gargalos operacionais e maior produtividade entre equipes.",
+    "projects.north.title": "Sistema de Gerenciamento Fiscal",
+    "projects.north.desc":
+      "Sistema corporativo desenvolvido para controle, organização e automação de rotinas fiscais e obrigações contábeis, trazendo maior agilidade operacional, conformidade e rastreabilidade de documentos.",
     "projects.aratesSite.title": "Site Institucional Arates Transportes",
     "projects.aratesSite.desc":
       "Website corporativo desenvolvido em React e TypeScript a partir de design sob medida no Figma, projetado para posicionamento de marca, carregamento rápido e captação comercial.",
@@ -112,6 +115,9 @@ const translations = {
     "projects.axel.title": "Enterprise Workflow System",
     "projects.axel.desc":
       "Custom internal workflow orchestration and process automation platform providing full stage traceability, structured approvals, and measurable team productivity gains.",
+    "projects.north.title": "Tax & Fiscal Management System",
+    "projects.north.desc":
+      "Enterprise platform built for North Contabilidade to control, organize, and automate tax workflows and accounting compliance with full document traceability.",
     "projects.aratesSite.title": "Arates Transportes Corporate Website",
     "projects.aratesSite.desc":
       "Modern corporate website built with React and TypeScript from a bespoke Figma design, focused on brand positioning, fast load times, and lead generation.",

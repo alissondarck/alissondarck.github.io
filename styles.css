@@ -484,7 +484,7 @@ p {
 }
 
 .project-featured {
-  grid-column: span 3;
+  grid-column: span 2;
   border-top: 3px solid var(--accent);
 }
 
