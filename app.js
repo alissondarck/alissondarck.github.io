@@ -10,6 +10,7 @@ const translations = {
     "hero.lead":
       "Sou Alisson Rodrigues Santana. Projeto e entrego sistemas corporativos, plataformas de gestão, workflows e aplicativos escaláveis usando o ecossistema Java, JavaScript/TypeScript, Flutter e desenvolvimento assistido por IA com Gemini, Claude Opus e LLMs.",
     "hero.ctaEmail": "Conversar por e-mail",
+    "dossier.role": "Engenheiro de Software & Especialista em IA",
     "dossier.title": "Perfil técnico",
     "dossier.coreLabel": "Especialidade",
     "dossier.coreValue": "Full Stack, Arquitetura & Transformação Digital",
@@ -87,6 +88,7 @@ const translations = {
     "hero.lead":
       "I'm Alisson Rodrigues Santana. I architect and deliver enterprise systems, logistics platforms, workflows, and cross-platform apps using the Java ecosystem, JavaScript/TypeScript, Flutter, and AI-driven engineering with Gemini, Claude Opus, and LLMs.",
     "hero.ctaEmail": "Send an email",
+    "dossier.role": "Software Engineer & AI Specialist",
     "dossier.title": "Technical profile",
     "dossier.coreLabel": "Focus",
     "dossier.coreValue": "Full Stack, Architecture & Digital Transformation",
@@ -161,18 +163,17 @@ if (yearEl) {
   yearEl.textContent = new Date().getFullYear();
 }
 
-// Theme handling
+// Theme handling (defaults to dark to harmonize with low-key monochrome portrait)
 const root = document.documentElement;
 const themeToggle = document.getElementById("theme-toggle");
-const storedTheme = localStorage.getItem("portfolio-theme");
-const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+const storedTheme = localStorage.getItem("portfolio-theme-v2");
 
 function applyTheme(theme) {
   root.setAttribute("data-theme", theme);
-  localStorage.setItem("portfolio-theme", theme);
+  localStorage.setItem("portfolio-theme-v2", theme);
 }
 
-applyTheme(storedTheme || (prefersDark ? "dark" : "light"));
+applyTheme(storedTheme || "dark");
 
 if (themeToggle) {
   themeToggle.addEventListener("click", () => {
